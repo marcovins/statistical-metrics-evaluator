@@ -2,10 +2,12 @@ import logging, colorlog
 import matplotlib
 matplotlib.use('TkAgg')
 import matplotlib.pyplot as plt
+import numpy as np
 from sklearn.datasets import load_breast_cancer
 import tensorflow as tf
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
 
 log_format = (
     "%(log_color)s[%(asctime)s] %(levelname)s: %(message)s (%(filename)s:%(lineno)d)"
